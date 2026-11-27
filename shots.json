@@ -1,0 +1,6 @@
+[
+  { "file": "1-cover.jpg", "path": "#/", "view": "All 36 deals, search, filters, and best-deals strip", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-deal.jpg", "path": "#/deal/apple-airpods-pro-3-wireless-earbuds-amazon", "view": "Price file, Amazon and Target comparison, store link, and source receipt", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-phone.jpg", "path": "#/", "view": "Phone shortlist scrolled to search, stacked filters, and a complete single-column deal card", "scrollTo": "filters", "viewport": { "width": 390, "height": 844 } },
+  { "file": "4-filtered.jpg", "path": "#/?q=shark&category=Home&store=Amazon&min=40", "view": "Combined text, category, store, and minimum-discount filters", "viewport": { "width": 1280, "height": 800 } }
+]

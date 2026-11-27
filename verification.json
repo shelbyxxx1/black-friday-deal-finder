@@ -1,0 +1,125 @@
+{
+  "verifiedAt": "2026-11-27T08:28:14.780Z",
+  "runtimes": {
+    "primary": "v24.22.1",
+    "compatibility": "v22.23.5"
+  },
+  "research": {
+    "offers": 36,
+    "distinctProducts": 27,
+    "stores": 21,
+    "categories": 12,
+    "comparisonPairs": 9,
+    "pricePairsAudited": 36,
+    "guardianPublication": "2026-11-27T05:01:54Z",
+    "sourcePayloadHashesVerified": 3
+  },
+  "packaging": {
+    "exitCodes": {
+      "first": 0,
+      "repeat": 0,
+      "node22": 0
+    },
+    "dossierBytes": 449301,
+    "dossierMaximumBytes": 1572864,
+    "dossierTextBytes": 90190,
+    "dossierSha256": "35578fb93fc49754307592253aae35c56e2aa9500ce026a1c7f8ad8657a4c2c1",
+    "outputTreesByteIdentical": true,
+    "sourceCopiesByteIdentical": true,
+    "node22OutputByteIdentical": true,
+    "vendorUnchanged": true,
+    "vendorSha256": "4c8da1c8e76490b3a847670f49137d3ec23953e3c988fe6a6cb320fce5739240",
+    "appFiles": 33,
+    "appBytes": 104939
+  },
+  "browser": {
+    "initialCards": 36,
+    "searchShark": 2,
+    "searchStore": 1,
+    "searchCategory": 4,
+    "kitchen": 5,
+    "kitchen40": 2,
+    "emptyState": true,
+    "clearFilters": true,
+    "allSorts": true,
+    "backPreservesFilters": true,
+    "savedDeals": true,
+    "escapedInput": true,
+    "detail": true,
+    "storeComparison": true,
+    "notFound": true,
+    "methodology": true,
+    "allDetailRoutes": 36,
+    "responsiveWidths": [
+      360,
+      520,
+      768,
+      1280
+    ],
+    "filteredCombination": 1,
+    "phoneColumns": 1,
+    "externalRequests": 0,
+    "consoleErrors": 0
+  },
+  "cliDOM": {
+    "initialCards": 36,
+    "searchCards": 2,
+    "minimum50Cards": 8,
+    "detailAndComparison": true
+  },
+  "staticAudit": {
+    "noForbiddenAppLoadsOrAPIs": true,
+    "readmeLiveBadges": 3,
+    "claimFileExact": true
+  },
+  "server": {
+    "node22PortFlag": 8081,
+    "get": 200,
+    "notFound": 404,
+    "post": 405,
+    "pathTraversalDenied": true
+  },
+  "screenshots": [
+    {
+      "file": "screenshots/1-cover.jpg",
+      "width": 1280,
+      "height": 800,
+      "bytes": 99974,
+      "format": "JPEG",
+      "sha256": "8a0e8454cebf914137e1dd3b94e32595ec1da40cdf5300234b8b5e2e61b13f71"
+    },
+    {
+      "file": "screenshots/2-deal.jpg",
+      "width": 1280,
+      "height": 800,
+      "bytes": 68388,
+      "format": "JPEG",
+      "sha256": "493c7d2e01c31ad7320bf1342b62c458430fa3887e6dc4a1648dbf7a838a71fe"
+    },
+    {
+      "file": "screenshots/3-phone.jpg",
+      "width": 390,
+      "height": 844,
+      "bytes": 32593,
+      "format": "JPEG",
+      "sha256": "a7c6a520e9dc81bfa4a58eb299de698c3a102c639b6181aff0c3aa54dc2f2cbc"
+    },
+    {
+      "file": "screenshots/4-filtered.jpg",
+      "width": 1280,
+      "height": 800,
+      "bytes": 64378,
+      "format": "JPEG",
+      "sha256": "40f5f829b526d515c46c0194363e10bf44a229d1677cf1a0b50a98786eddc64f"
+    }
+  ],
+  "resolvedIssues": [
+    "The first browser test raced hash navigation; rendered-route readiness checks now wait for the correct view.",
+    "Early captures included a fading save toast; final captures wait for opacity zero."
+  ],
+  "notes": [
+    "Exploratory blocked and 404 sources were excluded; retained roundup prices come from an article first published today.",
+    "The environment emitted an experimental proxy-agent warning under Node 22; the app, packaging, and tests still completed successfully."
+  ],
+  "outstandingFailures": []
+}

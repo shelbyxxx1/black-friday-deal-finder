@@ -1,0 +1,13 @@
+{
+  "name": "cutline-black-friday",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node serve.ts",
+    "test": "node --test tests/unit.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "package": "node main.ts"
+  }
+}
