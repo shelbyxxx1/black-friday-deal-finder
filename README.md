@@ -34,7 +34,7 @@ All retained prices were researched with `curl` during this session, after the o
 - **One offer:** [Dell’s XPS 13 page](https://www.dell.com/en-us/shop/cty/spd/xps13dx13260), checked at `2026-11-27T07:51:59Z`. The store’s $549.99 / $749.99 figures are retained, including cents and the estimated-value caveat.
 - **One offer:** [Therabody’s Theragun Prime Plus page](https://www.therabody.com/products/theragun-prime-plus), checked at `2026-11-27T07:52:00Z`. The store showed $349.99 / $429.99; its structured offer also indicated availability at that check.
 
-`research/evidence.json` contains the fact ledger: each product, store, price pair, link, UTC check time, attribution, evidence phrase, conditions, and SHA-256 hashes of the fetched source payloads. It does not reproduce the articles. No retained offer relies on a rolling article first published before today. No starter deals or images are used.
+`app/data.js` contains the embedded fact ledger: each product, store, price pair, link, UTC check time, attribution, evidence phrase, and conditions. Its source registry retains SHA-256 hashes of the fetched source payloads. It does not reproduce the articles. No retained offer relies on a rolling article first published before today. No starter deals or images are used.
 
 Percentage discounts are `Math.round((1 - price / was) * 100)`. Dollars saved are rounded to cents. The filter and percentage sort use that displayed, rounded percentage. Each source-listed store offer is counted separately: 36 offers cover 27 distinct products.
 
@@ -65,12 +65,13 @@ diff -r screenshots out/screenshots
 
 Packaging copies the site and screenshots byte-for-byte and emits `dossier.json`. Caps: source text 163,840 bytes; at most four screenshots, 262,144 bytes each; at most 993 app entries and 16,777,216 app bytes. The output location defaults to `/output`.
 
-`tests/browser.mjs` uses a separately available Puppeteer installation and Chromium; neither is an app or packaging dependency. With the server running:
+For a browser smoke check, start `node serve.ts` and use headless Chromium directly; no Puppeteer installation or environment-supplied module is needed:
 
 ```sh
-PUPPETEER_MODULE=/absolute/path/to/puppeteer-core/lib/puppeteer/puppeteer-core.js node tests/browser.mjs
+chromium --headless --no-sandbox --disable-gpu --virtual-time-budget=1800 --dump-dom 'http://127.0.0.1:8080/#/'
+chromium --headless --no-sandbox --disable-gpu --hide-scrollbars --window-size=1280,800 --virtual-time-budget=1800 --screenshot=/tmp/cutline-cover.png 'http://127.0.0.1:8080/#/'
 ```
 
-It exercises rendered search/filter/sort controls, empty/reset states, saved offers, escaping, back navigation, detail/comparison pages, all deal routes, mobile widths, external-request monitoring, and screenshots. DOM dumps and the detailed browser report are placed in ignored `tests/artifacts/`.
+Use the installed Chromium executable in place of `chromium` if needed. The list should contain 36 deal cards. Search for `shark` to narrow it to two, then select Amazon to narrow it to one. Open a price file and compare the four routes and viewports in `shots.json` with the retained screenshots.
 
 MIT licensed. `vendor/makefun-frontend.ts` is copied unchanged from the supplied kit.

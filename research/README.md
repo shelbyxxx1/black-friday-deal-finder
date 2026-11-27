@@ -1,8 +1,8 @@
 # Research notes
 
-`evidence.json` is a factual transcription ledger from live requests made on 2026-11-27, all after `2026-11-27T00:42:00Z`. Each retained price pair is traceable to a current store page or a roundup first published today. Full third-party articles and product photos are deliberately not redistributed.
+The offers embedded in `app/data.js` preserve the factual transcription ledger from live requests made on 2026-11-27, all after `2026-11-27T00:42:00Z`. Each retained price pair is traceable to a current store page or a roundup first published today. Full third-party articles and product photos are deliberately not redistributed.
 
-The Guardian source was fetched with `curl -L` and returned HTTP 200. Its structured publication timestamp is `2026-11-27T05:01:54Z`; modification timestamp is `2026-11-27T05:48:37Z`. The retained check is `2026-11-27T08:09:42Z`. The direct Dell and Therabody requests also returned HTTP 200. The ledger contains SHA-256 hashes of those response bodies.
+The Guardian source was fetched with `curl -L` and returned HTTP 200. Its structured publication timestamp is `2026-11-27T05:01:54Z`; modification timestamp is `2026-11-27T05:48:37Z`. The retained check is `2026-11-27T08:09:42Z`. The direct Dell and Therabody requests also returned HTTP 200. The source registry in `app/data.js` retains SHA-256 hashes of those response bodies.
 
 Reference-price subtleties are not hidden. For example, Amazon and Target give AirPods different reference prices; the Prime-only robe offer requires membership; the $3 cleaning paste saves only $3 despite its 50% badge. Nine source-listed products have two store offers. Comparisons are scoped to these offers, not the whole market.
 
